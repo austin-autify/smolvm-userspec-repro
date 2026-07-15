@@ -1,0 +1,6 @@
+# Identical to Dockerfile.name, but config.User is the NUMERIC uid of the same
+# account (nobody = 65534). This one boots — so the difference is name vs number,
+# not the account.
+FROM alpine:3
+USER 65534
+CMD ["true"]

@@ -1,0 +1,6 @@
+# config.User is a NAME ("nobody") — smolvm >=1.6 rejects this at boot.
+# nobody is a real, existing account in alpine (uid 65534), so this is NOT a
+# missing-user problem: the name simply isn't a number.
+FROM alpine:3
+USER nobody
+CMD ["true"]
